@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>KAIRO Build | General Contractor</title>
+    <meta name="description" content="KAIRO Build: commercial, residential and civil construction. One crew, one schedule, built to outlast." />
+    <meta name="theme-color" content="#0b0c0e" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <canvas id="webgl" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#hero" data-scroll-to aria-label="KAIRO Build, back to top">
+        <span class="brand-word">KA<svg class="brand-beam" viewBox="0 0 15 30" aria-hidden="true"><path d="M0 0h15v4.8h-4.5v20.4H15V30H0v-4.8h4.5V4.8H0z" /></svg>RO</span>
+        <span class="brand-sub">Build</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#services" data-scroll-to>Services</a>
+        <a href="#services" data-scroll-to data-progress="0.64">Process</a>
+        <a href="#projects" data-scroll-to>Projects</a>
+        <a href="#contact" data-scroll-to>Contact</a>
+      </nav>
+      <a class="btn btn--primary btn--sm" href="#contact" data-scroll-to>Get a quote</a>
+      <div class="scroll-progress" aria-hidden="true"><i data-scroll-bar></i></div>
+    </header>
+
+    <main>
+      <!-- 01: crane lifts the I-beam out of the wordmark -->
+      <section id="hero" class="chapter chapter--hero" aria-label="Introduction">
+        <div class="stage" data-stage>
+          <h1 class="sr-only">KAIRO Build: general contractor for commercial, residential and civil construction</h1>
+          <div class="hero-intro" data-hero-intro>
+            <p class="eyebrow"><span class="dot"></span>General Contractor · Austin, TX · Since 2006</p>
+            <p class="hero-lede">Commercial, residential and civil construction, engineered, scheduled and delivered by one crew.</p>
+          </div>
+          <div class="scroll-cue" data-hero-cue><span>Scroll to build</span><i></i></div>
+          <dl class="hud hud--hero" data-hero-hud aria-hidden="true">
+            <div><dt>Hook height</dt><dd data-hook>0.0 m</dd></div>
+            <div><dt>Load</dt><dd data-load>0.0 t</dd></div>
+            <div><dt>Slew</dt><dd data-slew>000°</dd></div>
+          </dl>
+          <div class="hero-outro" data-hero-outro>
+            <h2 class="display">Built to<br />outlast.</h2>
+            <p>From the first excavation to the final handover: one crew, one schedule, no surprises.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" href="#contact" data-scroll-to>Get a free estimate</a>
+              <a class="btn btn--ghost" href="#projects" data-scroll-to>Explore a project</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 + 03 + 04: split-screen truck → container portal → time-lapse (one stage, swapped in the dark) -->
+      <section id="services" class="chapter chapter--services" aria-label="Services and process">
+        <div class="stage" data-stage>
+          <div class="truck-ui" data-truck-ui>
+            <div class="split-top" data-split-top>
+              <p class="chapter-tag"><span>02</span>What we build</p>
+              <dl class="hud hud--truck" aria-hidden="true">
+                <div><dt>Speed</dt><dd><b data-speed>00</b> km/h</dd></div>
+                <div><dt>Odometer</dt><dd><b data-odo>00.0</b> km</dd></div>
+                <div><dt>Payload</dt><dd><b>18.4</b> t</dd></div>
+              </dl>
+            </div>
+            <div class="split-bottom" data-split-bottom>
+              <div class="track" data-track>
+                <article class="track-intro">
+                  <h2 class="display display--md">Five crews.<br />One schedule.</h2>
+                  <p>Every trade on our sites works to one master programme, so nothing waits on anything else.</p>
+                </article>
+                <article class="card">
+                  <span class="card-no">01</span>
+                  <h3>Commercial</h3>
+                  <p>Offices, retail and mixed-use buildings, from shell and core to fit-out.</p>
+                  <ul class="tags"><li>Mid-rise</li><li>Tilt-up</li><li>Fit-out</li></ul>
+                </article>
+                <article class="card">
+                  <span class="card-no">02</span>
+                  <h3>Residential</h3>
+                  <p>Multifamily, townhomes and custom homes, built to code and to budget.</p>
+                  <ul class="tags"><li>Multifamily</li><li>Custom</li><li>Additions</li></ul>
+                </article>
+                <article class="card">
+                  <span class="card-no">03</span>
+                  <h3>Civil &amp; site work</h3>
+                  <p>Excavation, grading, utilities and paving, done with our own fleet.</p>
+                  <ul class="tags"><li>Earthworks</li><li>Utilities</li><li>Paving</li></ul>
+                </article>
+                <article class="card">
+                  <span class="card-no">04</span>
+                  <h3>Steel erection</h3>
+                  <p>Structural steel, decking and connections, with certified welders on every crew.</p>
+                  <ul class="tags"><li>Structural</li><li>Decking</li><li>Cranes</li></ul>
+                </article>
+                <article class="card">
+                  <span class="card-no">05</span>
+                  <h3>Renovation</h3>
+                  <p>Occupied-building upgrades, phased so your business never closes.</p>
+                  <ul class="tags"><li>Phased</li><li>Seismic</li><li>MEP</li></ul>
+                </article>
+                <article class="track-end">
+                  <dl class="stats">
+                    <div><dt>Projects delivered</dt><dd>320+</dd></div>
+                    <div><dt>On-time handover</dt><dd>96%</dd></div>
+                    <div><dt>Years building</dt><dd>20</dd></div>
+                  </dl>
+                  <a class="btn btn--primary" href="#contact" data-scroll-to>Start your project</a>
+                </article>
+              </div>
+              <div class="track-progress" aria-hidden="true"><i data-track-bar></i></div>
+            </div>
+            <p class="portal-caption" data-portal-caption aria-hidden="true">Next stop: <em>the job site</em></p>
+          </div>
+
+          <div class="tl-ui" data-tl-ui>
+            <div class="tl-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <p class="tl-rec" aria-hidden="true"><span class="rec-dot"></span>REC <span data-tl-stamp>CAM 02</span></p>
+            <p class="chapter-tag tl-tag"><span>03</span>How we build</p>
+            <div class="tl-counter">
+              <span class="tl-day-label">Day</span>
+              <span class="tl-day" data-day>001</span>
+              <span class="tl-of">/ 640</span>
+            </div>
+            <div class="tl-phase" data-tl-phase>
+              <p class="tl-phase-no">Phase <span data-phase-no>01</span></p>
+              <h3 data-phase-name>Groundbreaking</h3>
+              <p data-phase-desc>Survey, permits, utilities located and the site secured.</p>
+            </div>
+            <div class="tl-timeline" aria-hidden="true">
+              <div class="tl-track"><i data-tl-fill></i></div>
+              <ol>
+                <li data-tl-tick class="is-on"><b>001</b>Ground</li>
+                <li data-tl-tick><b>161</b>Foundation</li>
+                <li data-tl-tick><b>321</b>Structure</li>
+                <li data-tl-tick><b>480</b>Exterior</li>
+                <li data-tl-tick><b>640</b>Handover</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="blackout" data-blackout aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- 05: interactive floor picker -->
+      <section id="projects" class="chapter chapter--tower" aria-label="Featured project">
+        <div class="stage" data-stage>
+          <div class="tower-intro" data-tower-intro>
+            <p class="chapter-tag"><span>04</span>Featured project</p>
+            <h2 class="display display--md">Harbor Point</h2>
+            <dl class="facts">
+              <div><dt>Levels</dt><dd>15</dd></div>
+              <div><dt>Area</dt><dd>142,000 sq ft</dd></div>
+              <div><dt>Delivered</dt><dd>640 days</dd></div>
+            </dl>
+            <p class="tower-hint" data-tower-hint><span class="pointer-only">Hover a floor to explore it, then click to step inside.</span><span class="touch-only">Tap a floor to explore it, then tap again to step inside.</span></p>
+          </div>
+          <ol class="floor-list" data-floor-list aria-label="Choose a floor"></ol>
+          <div class="floor-label" data-floor-label aria-hidden="true"></div>
+          <aside class="floor-panel" data-floor-panel aria-live="polite">
+            <p class="chapter-tag"><span>HP</span>Harbor Point</p>
+            <h3 data-fp-level>Level 07</h3>
+            <dl>
+              <div><dt>Use</dt><dd data-fp-use>Office</dd></div>
+              <div><dt>Floor plate</dt><dd data-fp-area>9,800 sq ft</dd></div>
+              <div><dt>Ceiling</dt><dd data-fp-ceiling>11'6"</dd></div>
+              <div><dt>Status</dt><dd><span class="status" data-fp-status>Leased</span></dd></div>
+            </dl>
+            <div class="btn-row">
+              <button type="button" class="btn btn--ghost" data-fp-back>← Back to tower</button>
+              <a class="btn btn--primary" href="#contact" data-scroll-to data-exit-tower>Build something like this</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 06: conversion -->
+      <section id="contact" class="contact" aria-labelledby="contact-title">
+        <div class="contact-inner">
+          <div class="contact-copy">
+            <p class="chapter-tag"><span>05</span>Start a project</p>
+            <h2 id="contact-title" class="display display--md">Let's build something that lasts.</h2>
+            <ul class="promises">
+              <li><b>Free on-site estimate</b>An estimator walks the site with you, usually within 48 hours.</li>
+              <li><b>Fixed-price proposal in 5 days</b>Line-item pricing, with no allowances hiding the real number.</li>
+              <li><b>Licensed, bonded and insured</b>Every crew, every site, every time.</li>
+            </ul>
+            <p class="contact-direct">Prefer to talk? <a href="tel:+15550142290">(555) 014-2290</a></p>
+          </div>
+
+          <form class="lead-form" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate data-lead-form>
+            <input type="hidden" name="form-name" value="quote" />
+            <p class="hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+            <div class="form-head">
+              <h3>Request a free estimate</h3>
+              <p>Takes 30 seconds. We reply within one business day.</p>
+            </div>
+            <div class="field">
+              <label for="f-name">Full name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Jordan Avery" />
+              <p class="error" data-error-for="name"></p>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="f-phone">Phone</label>
+                <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(512) 555-0134" />
+                <p class="error" data-error-for="phone"></p>
+              </div>
+              <div class="field">
+                <label for="f-email">Email</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com" />
+                <p class="error" data-error-for="email"></p>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="f-type">Project type</label>
+                <select id="f-type" name="type" required>
+                  <option value="">Select one…</option>
+                  <option>Commercial</option>
+                  <option>Residential</option>
+                  <option>Civil &amp; site work</option>
+                  <option>Steel erection</option>
+                  <option>Renovation</option>
+                  <option>Not sure yet</option>
+                </select>
+                <p class="error" data-error-for="type"></p>
+              </div>
+              <div class="field">
+                <label for="f-zip">Project ZIP</label>
+                <input id="f-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" required placeholder="78701" />
+                <p class="error" data-error-for="zip"></p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-msg">Tell us about it <span class="opt">(optional)</span></label>
+              <textarea id="f-msg" name="message" rows="3" placeholder="Size, timeline, budget range…"></textarea>
+            </div>
+            <button class="btn btn--primary btn--block" type="submit" data-submit><span>Get my free estimate</span></button>
+            <p class="form-note">No spam, no call centres. A KAIRO estimator will reply personally.</p>
+
+            <div class="form-success" data-success role="status" aria-live="polite" tabindex="-1">
+              <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" /><path d="M15 27l7 7 15-16" /></svg>
+              <h3>Thanks, <span data-success-name>there</span>.</h3>
+              <p>Your request is in. An estimator will call you within one business day to book your site visit.</p>
+              <button type="button" class="btn btn--ghost btn--sm" data-reset>Send another request</button>
+            </div>
+          </form>
+        </div>
+
+        <footer class="site-footer">
+          <div class="footer-brand">
+            <span class="brand-word">KA<svg class="brand-beam" viewBox="0 0 15 30" aria-hidden="true"><path d="M0 0h15v4.8h-4.5v20.4H15V30H0v-4.8h4.5V4.8H0z" /></svg>RO</span>
+            <p>General contractor · Austin, TX</p>
+          </div>
+          <div class="footer-cols">
+            <p>1200 Rowan Ave, Suite 400<br />Austin, TX 78701</p>
+            <p><a href="tel:+15550142290">(555) 014-2290</a><br /><a href="mailto:hello@kairobuild.example">hello@kairobuild.example</a></p>
+            <p>Licensed GC #TX-000000<br />Bonded &amp; insured</p>
+          </div>
+          <p class="footer-legal">© 2026 KAIRO Build. A design prototype for a fictional company.</p>
+        </footer>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
